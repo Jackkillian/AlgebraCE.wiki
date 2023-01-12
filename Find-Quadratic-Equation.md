@@ -3,9 +3,9 @@ _Takes 3 points and outputs a quadratic equation that lies on all of them, if po
 
 ### Input
 3 Points: 
-- (`X`, `Y`)
-- (`X2`, `Y2`) 
-- (`X3`, `Y3`)
+- (`X`, `Y`): point 1
+- (`X2`, `Y2`): point 2
+- (`X3`, `Y3`): point 3
 
 ### Output
 Outputs the following values:
