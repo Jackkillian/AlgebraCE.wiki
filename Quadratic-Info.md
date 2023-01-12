@@ -2,7 +2,7 @@
 _Gets information about a quadratic equation: X-intercepts, y-intercept, discriminant, vertex, etc._
 
 ### Input
-Prompts for the values of the equation `Ax²+Bx+C=0`.
+Prompts for the values of the equation `Ax²+Bx+C=0`.  
 3 values:
 - `A`: the A coefficient of `Ax²+Bx+C=0`
 - `B`: the B coefficient of `Ax²+Bx+C=0`
